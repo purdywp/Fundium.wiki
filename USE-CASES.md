@@ -1,5 +1,5 @@
 Use Case Section | SAMPLE
-:---: | :---:
+:--- | :---
 Use Case Name | 
 Participatin Actors |
 Goal/Summary | 
@@ -12,7 +12,7 @@ Alternate Path |
 #UC1
 
 Use Case Section | TEXT
-:---: | :---:
+:--- | :---
 Use Case Name | Login
 Participatin Actors | the user
 Goal/Summary | Connect to your metamask account to be able to use cryptocurrency 
