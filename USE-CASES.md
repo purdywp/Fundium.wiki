@@ -12,7 +12,7 @@ Alternate Path |
 #UC1
 
 Use Case Section | TEXT
-:--- | :---
+|:--- | :---|
 Use Case Name | Create a project
 Participatin Actors | the user
 Goal/Summary | User creates a project on the website that can be donated to by other users
