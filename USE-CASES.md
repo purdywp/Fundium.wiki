@@ -22,7 +22,7 @@ Flow of Events | (1). User enters the website. <br>
 <br>(2). User clicks the connect wallet/login button 
 <br>(3). System gets the information about the user’s unique metamask wallet from the metamask extension
 <br>(4). System fetches user information from blockchain mapping using wallet.
-<br>(5). Display message for successful login
+<br>(5). Display message for successful login|
 Alternate Path | 
 
 
